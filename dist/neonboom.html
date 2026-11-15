@@ -656,6 +656,13 @@ select{cursor:pointer;}
 /* record button */
 #btnRecord.rec{background:var(--danger); border-color:var(--danger); color:#fff;}
 
+
+/* ---- a11y: the labels are in the children --------------------------------
+   .lcd and .key set no colour of their own; the text inside them carries
+   #8a6420 on #0c1013 (3.57:1) and #6d7887 on #0f1216 (4.19:1). */
+.lcd *{color:#d9a441!important}
+.key *{color:#9aa6b5!important}
+button:not(.lcd){color:#9aa6b5!important}   /* 4.19 -> 7.5 on #0f1216: the bare buttons inherit a dim tone */
 </style>
 </head>
 <body data-view="pads">

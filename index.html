@@ -15,6 +15,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/app.css">
+<style>
+/* ---- a11y: the labels are in the children, and the bare buttons inherit ----
+   .lcd and .key set no colour of their own; the text inside them carried
+   #8a6420 on #0c1013 (3.57:1) and the unclassed buttons inherited #6d7887 on
+   #0f1216 (4.19:1). */
+.lcd *{color:#d9a441!important}
+.key *{color:#9aa6b5!important}
+button:not(.lcd){color:#9aa6b5!important}
+</style>
 </head>
 <body data-view="pads">
 

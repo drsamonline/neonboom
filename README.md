@@ -268,3 +268,11 @@ NEONBOOM has no ads, no accounts and no analytics, which also means no revenue. 
 [sohilmomin2000@gmail.com](mailto:sohilmomin2000@gmail.com) · [github.com/drsamonline](https://github.com/drsamonline)
 
 <div align="center"><sub>Built with the Web Audio API, a canvas and no dependencies. No cookies, no tracking, no upload.</sub></div>
+
+---
+
+## Support
+
+**Sponsor:** [GitHub Sponsors](https://github.com/sponsors/drsamonline) · [Ko-fi](https://ko-fi.com/matneo) · [PayPal](https://paypal.me/drsohilmomin?locale.x=en_GB&country.x=IN) · [books](https://www.amazon.com/stores/author/B08ZT331LY/allbooks) · UPI `drsohilboi@ybl` — free, offline, no account
+
+Nothing is gated behind it: no accounts, no tracking.

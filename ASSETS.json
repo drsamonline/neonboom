@@ -1,0 +1,173 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/img/apple-touch-icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/img/icon-192.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "assets/img/icon-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the app icon, generated for the web app manifest"
+    },
+    {
+      "path": "assets/img/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/img/social.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn by forge tools/readme-visuals.py"
+    },
+    {
+      "path": "docs/img/desktop.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/inspector.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/pads-fx.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/phone-arrange.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/phone-mixer.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/phone-pads.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/social.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/img/tablet.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "electron/build/icon.ico",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/128x128.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/16x16.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/256x256.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/32x32.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/48x48.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/512x512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "electron/build/icons/64x64.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the Electron app icon, committed for the desktop build"
+    },
+    {
+      "path": "pack/neonboom-pack-v1.zip",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    }
+  ]
+}

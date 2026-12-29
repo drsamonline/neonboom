@@ -287,5 +287,8 @@ Nothing is gated behind it: no accounts, no tracking.
 
 ```
 node test-node.js
-0 passed, 0 failed
+197 passed, 0 failed
 ```
+
+The two suites drive a real Chrome, so `CHROME_PATH` has to point at one, and the standalone bundle
+has to be built first (`node scripts/build-standalone.mjs`). `.github/workflows/test.yml` does both.

@@ -18,9 +18,11 @@ let passed = 0, failed = 0, broke = 0;
 for (const name of SUITES) {
   const run = spawnSync(process.execPath, [path.join(HERE, "tests", name)], { encoding: "utf8", timeout: 300000 });
   const out = String(run.stdout || "") + String(run.stderr || "");
-  const re = /(\d+)\/(\d+) assertions passed/g;
+  /* The suites print "75 passed · 0 failed · 75 assertions" — not "N/M assertions passed", which is
+   * what this runner looked for, so a green run counted 0 and the README said so. */
+  const re = /(\d+) passed · (\d+) failed · (\d+) assertions/g;
   let m;
-  while ((m = re.exec(out))) { passed += Number(m[1]); failed += Number(m[2]) - Number(m[1]); }
+  while ((m = re.exec(out))) { passed += Number(m[1]); failed += Number(m[2]); }
   if (run.status !== 0) {
     broke++;
     console.error(name + " exited " + run.status);

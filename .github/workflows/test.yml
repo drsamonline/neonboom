@@ -60,9 +60,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      # The same three steps the `headless` job above takes, for the same reason: the suites drive a
+      # real Chrome, so one has to be installed and its path given, and the standalone bundle the
+      # suites read has to be built. Without them the claims check fails on the first launch.
+      - name: Install a known Chrome
+        uses: browser-actions/setup-chrome@v1
+        id: chrome
       - name: Install the suite's dependencies
         run: npm install --no-audit --no-fund
+      - name: Build the single-file bundle
+        run: node scripts/build-standalone.mjs
       - name: The five checks, pinned to gate-kit's canonical commit
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
         run: |
           git clone --quiet https://github.com/drsamonline/gate-kit /tmp/gate-kit
           git -C /tmp/gate-kit checkout --quiet 67be0cae27e2a9bfcc18ffc3583103eb1673131e

@@ -70,6 +70,8 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Build the single-file bundle
         run: node scripts/build-standalone.mjs
+      - name: Every file the page loads is in the worker's cache list
+        run: node tools/check-sw.mjs
       - name: The five checks, pinned to gate-kit's canonical commit
         env:
           CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
